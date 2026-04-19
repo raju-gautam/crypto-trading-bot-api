@@ -10,7 +10,7 @@ User API ke through:
 - Order status check kar sakta hai
 
 ## Tech Stack
-- Python 3
+- Python 
 - FastAPI
 - Pydantic
 - Uvicorn
